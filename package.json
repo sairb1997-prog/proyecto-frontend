@@ -1,0 +1,17 @@
+{
+  
+"type": "module",
+
+  "name": "frontend-ejs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    
+"dev": "node --env-file=.env index.js"
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
